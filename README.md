@@ -1,7 +1,7 @@
 # ShopOps — Automated Deployment of an E-Commerce Platform on AWS
 
 **University of Constantine 2 • NTIC Faculty • DevOps & AWS Cloud Module**  
-**Team:** Aouati Nacef Zakaria • Assim abada taha othmane • samai kheirredine junior  
+**Team:** Aouati Nacef Zakaria • Assim abada taha othmane • samai kheirredine 
 **Upstream Reference:** [`aws-containers/retail-store-sample-app`](https://github.com/aws-containers/retail-store-sample-app)
 
 ---
